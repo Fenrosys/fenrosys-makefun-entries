@@ -1,9 +1,6 @@
 import os
 
-ENTRY = """Subjects: [Name], quick idea for [team] / Saw [trigger] at [company] / [Result] without [pain]?
-Hi [Name] — noticed [specific trigger]. Teams like yours use [product] to get [result] without [pain]. Worth a 15-min look at how [similar company] did it?
-CTA: Open to Thursday 10:00 or 14:00?
-Follow-up: [Name], closing the loop — if [pain] isn't a priority, I'll disappear. If it is, one reply gets you the 2-min teardown."""
+ENTRY = "Whisk 4g ceremonial matcha + 10g sugar/honey with 40g water at 75C until glossy, no lumps. Fill glass with 120g ice, pour 150g cold milk, then float matcha slowly over the back of a spoon. Tip: 75C water, never boiling — boiling makes matcha bitter and dull; whisk paste first, then layer."
 
 
 def emit():
