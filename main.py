@@ -1,1 +1,1 @@
-print("It works on my machine — your machine is simply running the unreleased sequel.")
+print("Please delete prod gently; it has feelings, backups, and a lawyer.")
